@@ -1,16 +1,31 @@
-## Hi there 👋
+# Talha Shahbaz
 
-<!--
-**mtalhashahbaz/mtalhashahbaz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO at [Design Dev](https://designdev.biz)**
 
-Here are some ideas to get you started:
+I lead Design Dev, a London-focused digital agency helping UK startups and small businesses with websites, online stores, custom software and AI products, with a studio in Sialkot, Pakistan.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we build
+
+- Website development
+- eCommerce stores
+- Custom software
+- AI solutions, automation and AI product development
+- Mobile apps
+- Cloud and DevOps
+- UI/UX design
+- Digital marketing and branding
+
+## Tech we work with
+
+WordPress · WooCommerce · Shopify · React · Next.js · Node.js · Flutter · React Native · AWS
+
+## Currently
+
+Growing Design Dev in the UK market and open to web, eCommerce, custom software and AI projects, as well as white-label agency partnerships.
+
+## Let's connect
+
+- Website: [designdev.biz](https://designdev.biz)
+- LinkedIn: [linkedin.com/in/mtalhashahbaz](https://www.linkedin.com/in/mtalhashahbaz)
+- Email: [info@designdev.biz](mailto:info@designdev.biz)
+- Phone / WhatsApp: +44 7459 579227
